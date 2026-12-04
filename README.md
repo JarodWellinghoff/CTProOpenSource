@@ -49,7 +49,7 @@ python -m build
 
 Slice numbers passed to the CLI are **one-based and inclusive**.
 
-### 2-D NPS
+### NPS
 
 ```bash
 ctpro nps /path/to/uniform-series \
